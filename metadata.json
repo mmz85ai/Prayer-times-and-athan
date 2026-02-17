@@ -1,0 +1,7 @@
+{
+  "name": "Nur Prayer Times",
+  "description": "A professional, accurate Muslim prayer times application with Qibla direction, daily spiritual insights powered by Gemini, and customizable calculation methods.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

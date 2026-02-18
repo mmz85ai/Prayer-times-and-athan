@@ -9,11 +9,16 @@ export const DEFAULT_SETTINGS: UserSettings = {
     fajr: true,
     sunrise: false,
     dhuhr: true,
-    asr: true,
     maghrib: true,
     isha: true
-  }
+  },
+  adhanSound: 'Makkah'
 };
+
+export const ADHAN_SOUNDS = [
+  { id: 'Makkah', label: 'Mecca', src: '/audio/Adhan-Makkah.mp3' },
+  { id: 'Madina', label: 'Medina', src: '/audio/Adhan-Madina.mp3' }
+];
 
 export const PRAYER_NAMES = [
   { id: 'fajr', label: 'Fajr', icon: '🌅' },

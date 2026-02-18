@@ -34,4 +34,10 @@ export interface UserSettings {
   madhab: Madhab;
   highLatitudeRule: 'None' | 'NightMiddle' | 'AngleBased' | 'OneSeventh';
   notifications: Record<string, boolean>;
+  adhanSound: string;
+}
+
+export enum AdhanSound {
+  Makkah = 'Makkah',
+  Madina = 'Madina'
 }
